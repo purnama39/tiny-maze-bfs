@@ -14,7 +14,7 @@ for _ in range(int(w[0])):
    if 0<=X<r and 0<=Y<c:
     t=g[X][Y]
     if t=='E':B=n+1;break
-    if t=='.':g[X][Y]='#';q.append(((X,Y),n+1))
+    if t=='.':g[X][Y]='#';q+=((X,Y),n+1),
  o+=B,
-n=p.split('/')[-1][:-3]
+n=os.path.basename(p)[:-3]
 open(O+'/'+n+'.out','w').write('\n'.join(map(str,o))+'\n')
